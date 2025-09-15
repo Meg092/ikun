@@ -10,8 +10,8 @@ class BattleMainView extends GetView<BattleMainLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.lesch.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.oberbrunner.value
+              ? const CircularProgressIndicator(color: Colors.deepOrange)
               : buildError(),
         ),
       ),
@@ -25,7 +25,7 @@ class BattleMainView extends GetView<BattleMainLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.owplbn();
+              controller.beovx();
             },
             icon: const Icon(
               Icons.restart_alt,

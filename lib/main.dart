@@ -2,10 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:graphic_battle/pages/battle_first/battle_first_binding.dart';
 import 'package:graphic_battle/pages/battle_first/battle_first_view.dart';
+import 'package:graphic_battle/pages/battle_main/battle_main_binding.dart';
+import 'package:graphic_battle/pages/battle_main/battle_main_view.dart';
 import 'package:graphic_battle/pages/battle_second/battle_second_binding.dart';
 import 'package:graphic_battle/pages/battle_second/battle_second_view.dart';
 import 'package:graphic_battle/pages/battle_tab/battle_tab_binding.dart';
 import 'package:graphic_battle/pages/battle_tab/battle_tab_view.dart';
+import 'package:graphic_battle/pages/battle_third/battle_third_bind.dart';
 import 'package:graphic_battle/pages/battle_third/battle_third_binding.dart';
 import 'package:graphic_battle/pages/battle_third/battle_third_view.dart';
 
@@ -89,7 +92,7 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       getPages: IKUN,
-      initialRoute: '/battle_tab',
+      initialRoute: '/',
       theme: ThemeData(
         useMaterial3: true,
         primaryColor: primaryColor,
@@ -121,8 +124,10 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> IKUN = [
+  GetPage(name: '/', page: () => BattleMainView(), binding: BattleMainBinding()),
   GetPage(name: '/battle_tab', page: () => BattleTabWidget(), binding: BattleTabBinding()),
   GetPage(name: '/battle_first', page: () => BattleFirstWidget(), binding: BattleFirstBinding()),
   GetPage(name: '/battle_second', page: () => BattleSecondWidget(), binding: BattleSecondBinding()),
+  GetPage(name: '/battle_history', page: () => BattleThirdBind()),
   GetPage(name: '/battle_third', page: () => BattleThirdWidget(), binding: BattleThirdBinding()),
 ];

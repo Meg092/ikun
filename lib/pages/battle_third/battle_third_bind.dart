@@ -23,7 +23,7 @@ class BattleThirdBind extends GetView<BattleMainLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.cean.value)),
+              url: WebUri.uri(Uri.parse(controller.zhsiarv.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,
